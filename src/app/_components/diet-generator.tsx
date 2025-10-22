@@ -1,13 +1,13 @@
 'use client'
 
-import { Loader, Sparkles } from 'lucide-react'
+import { Loader, Sparkles, ArrowLeft } from 'lucide-react'
 import { useRef, useState } from 'react'
 import ReactMarkdown from 'react-markdown'
 import { Button } from '@/components/ui/button'
 import { Card } from '@/components/ui/card'
 import { DietData } from '@/types/diet-data'
 
-export function DietGenerator({ data }: { data: DietData }) {
+export function DietGenerator({ data, onBack }: { data: DietData; onBack?: () => void }) {
   const [output, setOutput] = useState('')
   const [isStreaming, setIsStreaming] = useState(false)
 
@@ -89,6 +89,7 @@ export function DietGenerator({ data }: { data: DietData }) {
                 <div className="rounded-full bg-gradient-to-br from-emerald-400 to-green-500 p-3 shadow-lg">
                   <Sparkles className="h-6 w-6 text-white" />
                 </div>
+                </div>
                 <div>
                   <h2 className="font-bold text-emerald-900 text-xl">{data.name}</h2>
                   <p className="text-gray-600 text-sm">
@@ -96,6 +97,17 @@ export function DietGenerator({ data }: { data: DietData }) {
                   </p>
                 </div>
               </div>
+              <div className="flex items-center gap-3">
+                {onBack && (
+                  <Button
+                    variant="outline"
+                    onClick={onBack}
+                    className="border-emerald-200 text-emerald-700 hover:bg-emerald-50"
+                  >
+                    <ArrowLeft className="w-4 h-4 mr-2" />
+                    Voltar
+                  </Button>
+                )}
               <Button
                 onClick={handleGenerate}
                 disabled={isStreaming}

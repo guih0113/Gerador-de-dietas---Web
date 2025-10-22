@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Gerador de Dietas',
-  description: 'Gerador de dietas usando Next.js, TypeScript e Tailwind CSS'
+  title: 'Assistente de Saúde',
+  description: 'Gerador de dietas e planos de treino personalizados usando IA'
 }
 
 export default function RootLayout({

@@ -1,16 +1,16 @@
 'use client'
 
-import { useState } from 'react'
-import { DietData } from '@/types/diet-data'
-import { DietForm } from './_components/diet-form'
-import { DietGenerator } from './_components/diet-generator'
+import { MainScreen } from './_components/main-screen'
 
 export default function Home() {
-  const [data, setData] = useState<DietData | null>(null)
-
-  function handleSubmit(userInfo: DietData) {
-    setData(userInfo)
+  function handleNavigate(screen: 'diet' | 'workout') {
+    if (screen === 'diet') {
+      window.location.href = '/diet'
+    } else if (screen === 'workout') {
+      // TODO: Implementar rota para treinos
+      alert('Funcionalidade de treinos será implementada em breve!')
+    }
   }
 
-  return <>{!data ? <DietForm onSubmit={handleSubmit} /> : <DietGenerator data={data} />}</>
+  return <MainScreen onNavigate={handleNavigate} />
 }
