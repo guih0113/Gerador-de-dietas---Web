@@ -13,11 +13,10 @@ export function MainScreen({ onNavigate }: MainScreenProps) {
     <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100 flex items-center justify-center p-4">
       <div className="w-full max-w-4xl">
         <div className="text-center mb-12">
-          <h1 className="text-4xl font-bold text-slate-900 mb-4">
-            Seu Assistente de Saúde
-          </h1>
+          <h1 className="text-4xl font-bold text-slate-900 mb-4">Seu Assistente de Saúde</h1>
           <p className="text-xl text-slate-600 max-w-2xl mx-auto">
-            Escolha o que você gostaria de gerar hoje: uma dieta personalizada ou um plano de treinos
+            Escolha o que você gostaria de gerar hoje: uma dieta personalizada ou um plano de
+            treinos
           </p>
         </div>
 
@@ -33,7 +32,7 @@ export function MainScreen({ onNavigate }: MainScreenProps) {
               </CardDescription>
             </CardHeader>
             <CardContent className="pt-0">
-              <Button 
+              <Button
                 onClick={() => onNavigate('diet')}
                 className="w-full bg-green-600 hover:bg-green-700 text-white font-medium py-3 text-lg"
               >
@@ -53,7 +52,7 @@ export function MainScreen({ onNavigate }: MainScreenProps) {
               </CardDescription>
             </CardHeader>
             <CardContent className="pt-0">
-              <Button 
+              <Button
                 onClick={() => onNavigate('workout')}
                 className="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 text-lg"
               >

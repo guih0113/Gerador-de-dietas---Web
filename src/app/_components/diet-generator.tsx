@@ -89,25 +89,25 @@ export function DietGenerator({ data, onBack }: { data: DietData; onBack?: () =>
                 <div className="rounded-full bg-gradient-to-br from-emerald-400 to-green-500 p-3 shadow-lg">
                   <Sparkles className="h-6 w-6 text-white" />
                 </div>
-                </div>
-                <div>
-                  <h2 className="font-bold text-emerald-900 text-xl">{data.name}</h2>
-                  <p className="text-gray-600 text-sm">
-                    {data.age} anos • {data.height}cm • {data.weight}kg
-                  </p>
-                </div>
               </div>
-              <div className="flex items-center gap-3">
-                {onBack && (
-                  <Button
-                    variant="outline"
-                    onClick={onBack}
-                    className="border-emerald-200 text-emerald-700 hover:bg-emerald-50"
-                  >
-                    <ArrowLeft className="w-4 h-4 mr-2" />
-                    Voltar
-                  </Button>
-                )}
+              <div>
+                <h2 className="font-bold text-emerald-900 text-xl">{data.name}</h2>
+                <p className="text-gray-600 text-sm">
+                  {data.age} anos • {data.height}cm • {data.weight}kg
+                </p>
+              </div>
+            </div>
+            <div className="flex items-center gap-3">
+              {onBack && (
+                <Button
+                  variant="outline"
+                  onClick={onBack}
+                  className="border-emerald-200 text-emerald-700 hover:bg-emerald-50"
+                >
+                  <ArrowLeft className="w-4 h-4 mr-2" />
+                  Voltar
+                </Button>
+              )}
               <Button
                 onClick={handleGenerate}
                 disabled={isStreaming}

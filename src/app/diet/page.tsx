@@ -26,11 +26,7 @@ export default function DietPage() {
     <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
       {/* Header with back button */}
       <div className="p-4">
-        <Button 
-          variant="outline" 
-          onClick={handleGoHome}
-          className="mb-4"
-        >
+        <Button variant="outline" onClick={handleGoHome} className="mb-4">
           <ArrowLeft className="w-4 h-4 mr-2" />
           Voltar ao início
         </Button>
