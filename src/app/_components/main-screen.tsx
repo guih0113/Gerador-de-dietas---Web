@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button'
 import { Apple, Dumbbell } from 'lucide-react'
 
 interface MainScreenProps {
-  onNavigate: (screen: 'diet' | 'workout') => void
+  onNavigate: (screen: 'diet' | 'training') => void
 }
 
 export function MainScreen({ onNavigate }: MainScreenProps) {
@@ -48,12 +48,12 @@ export function MainScreen({ onNavigate }: MainScreenProps) {
               </div>
               <CardTitle className="text-2xl text-slate-900">Gerar Treino</CardTitle>
               <CardDescription className="text-slate-600 text-base">
-                Desenvolva um plano de treinos personalizado para alcançar seus objetivos fitness
+                Desenvolva um plano de treinos sob medida, seja para ganho de massa, perda de peso ou manutenção, adaptado ao seu nível de experiência e equipamento disponível.
               </CardDescription>
             </CardHeader>
             <CardContent className="pt-0">
               <Button
-                onClick={() => onNavigate('workout')}
+                onClick={() => onNavigate('training')}
                 className="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 text-lg"
               >
                 Começar Treino
